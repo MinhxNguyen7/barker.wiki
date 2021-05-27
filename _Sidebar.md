@@ -4,4 +4,4 @@
 - [Images](https://github.com/MinhTheMerciless/twitter_clone/wiki/Images)
 - [News Articles](https://github.com/MinhTheMerciless/twitter_clone/wiki/News-Articles)
 ## Miscellaneous
-- FAQ
+- [FAQ](https://github.com/MinhTheMerciless/twitter_clone/wiki/FAQ)
